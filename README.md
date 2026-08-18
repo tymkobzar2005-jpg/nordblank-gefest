@@ -46,7 +46,7 @@ Chování řídí dvě proměnné prostředí (`src/lib/env.ts`):
 | `RESEND_API_KEY` | API klíč Resend pro odeslání e-mailu |
 | `CONTACT_NOTIFY_EMAIL` | Adresa, na kterou se poptávky kopírují |
 
-**Důležité:** pokud některá z těchto proměnných chybí, e-mail se **neodešle** — poptávka se pouze zaloguje do serverové konzole (`console.log`). Vědomě zde není žádný natvrdo zapsaný fallback na reálnou schránku GEFEST (`info@gefest.com.ua` je jen zobrazený kontakt na stránce, ne příjemce technických poptávek) — tohle je portfolio demo, ne ostrý web klienta. Pro reálné doručování poptávek nastav obě proměnné ve Vercel projektu na adresu, kterou vlastní/hlídá agentura (např. schránka Nord Blank), ne na scrapnutý kontakt firmy z dema.
+**Důležité:** pokud některá z těchto proměnných chybí, e-mail se **neodešle** — poptávka se pouze zaloguje do serverové konzole (`console.log`). V kódu není žádný natvrdo zapsaný fallback na příjemce (`info@gefest.example` na stránce je jen vymyšlený zobrazený kontakt, ne příjemce technických poptávek) — tohle je portfolio demo, ne ostrý web klienta. Pro reálné doručování poptávek nastav obě proměnné ve Vercel projektu na adresu, kterou vlastní/hlídá agentura (např. schránka Nord Blank).
 
 ## Decisions
 
