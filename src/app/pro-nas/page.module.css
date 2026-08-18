@@ -1,0 +1,42 @@
+.values {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.value {
+  border-top: 2px solid var(--color-accent);
+  padding-top: 18px;
+}
+
+.valueTitle {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.valueText {
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+
+.teamSection {
+  background-color: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+}
+
+.teamHeading {
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  margin-bottom: 40px;
+}
+
+@media (max-width: 900px) {
+  .values {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .values {
+    grid-template-columns: 1fr;
+  }
+}
