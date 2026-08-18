@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://gefest.com.ua/sitemap.xml",
+    sitemap: "https://gefest.nordblank.cz/sitemap.xml",
   };
 }

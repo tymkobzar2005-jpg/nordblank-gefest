@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { getClientIp, isRateLimited } from "@/lib/rate-limit";
 import { isNonEmptyString, isValidEmail } from "@/lib/validate";
+import { notifyInquiry } from "@/lib/notify";
 
 export async function POST(request: NextRequest) {
   const ip = getClientIp(request.headers);
@@ -36,12 +37,11 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ error: "Напишіть, будь ласка, повідомлення." }, { status: 400 });
   }
 
-  // Демо-проєкт: у продакшені тут була б відправка на email/CRM (наприклад, Resend).
-  console.log("[kontakty message]", {
-    name: body.name,
-    email: body.email,
-    phone: body.phone,
-    message: body.message,
+  await notifyInquiry({
+    name: body.name as string,
+    email: body.email as string,
+    phone: typeof body.phone === "string" ? body.phone : undefined,
+    message: body.message as string,
   });
 
   return NextResponse.json({ ok: true });

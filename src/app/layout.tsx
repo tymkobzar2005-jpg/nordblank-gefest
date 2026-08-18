@@ -19,7 +19,7 @@ const inter = Inter({
   display: "swap",
 });
 
-const siteUrl = "https://gefest.com.ua";
+const siteUrl = "https://gefest.nordblank.cz";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-const siteUrl = "https://gefest.com.ua";
+const siteUrl = "https://gefest.nordblank.cz";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const routes = ["", "/nerukhomist", "/proektuvannya", "/pro-nas", "/kontakty"];
