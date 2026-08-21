@@ -63,7 +63,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     name: company.name,
     legalName: company.legalName,
     description: company.description,
-    image: `${siteUrl}/og-image.jpg`,
     url: siteUrl,
     telephone: company.phoneDisplay,
     email: company.email,

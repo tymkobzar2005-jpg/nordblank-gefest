@@ -40,6 +40,14 @@ export default function Footer() {
         </div>
       </div>
 
+      <p className={`container ${styles.disclaimer}`}>
+        Це концепт редизайну, створений агенцією Nord Blank як приклад для портфоліо. Це не
+        офіційний сайт компанії GEFEST. Офіційний сайт:{" "}
+        <a href="https://gefestproekt.com.ua" target="_blank" rel="noopener noreferrer">
+          gefestproekt.com.ua
+        </a>
+      </p>
+
       <div className={`container ${styles.bottom}`}>
         <p>
           © <YearStamp /> {company.name}. Усі права захищені.
